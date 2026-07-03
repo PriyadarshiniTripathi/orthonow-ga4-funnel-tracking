@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OrthoNow - GTM Tracking Demo</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>OrthoNow</h1>
+        <p>Orthopaedic Clinic Appointment Demo</p>
+    </header>
+
+    <main>
+
+        <!-- ========================= -->
+        <!-- Booking Form -->
+        <!-- ========================= -->
+
+        <section id="booking">
+            <h2>Book a Consultation</h2>
+
+            <!-- Step 1 -->
+            <div id="step1">
+
+                <h3>Step 1</h3>
+
+                <label>Select Clinic</label>
+
+                <select id="clinic">
+                    <option>Select Clinic</option>
+                    <option>Bengaluru</option>
+                    <option>Hyderabad</option>
+                    <option>Chennai</option>
+                </select>
+
+                <label>Select Specialty</label>
+
+                <select id="specialty">
+                    <option>Select Specialty</option>
+                    <option>Knee Replacement</option>
+                    <option>Sports Injury</option>
+                    <option>Spine Care</option>
+                </select>
+
+                <button id="step1Btn">Next</button>
+
+            </div>
+
+            <!-- Step 2 -->
+            <div id="step2" style="display:none;">
+
+                <h3>Step 2</h3>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter Name"
+                >
+
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="Phone Number"
+                >
+
+                <input
+                    type="date"
+                    id="date"
+                >
+
+                <button id="step2Btn">
+                    Next
+                </button>
+
+            </div>
+
+            <!-- Step 3 -->
+            <div id="step3" style="display:none;">
+
+                <h3>Step 3</h3>
+
+                <p>Confirm your booking.</p>
+
+                <button id="confirmBtn">
+                    Confirm Booking
+                </button>
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <!-- ========================= -->
+        <!-- Call Button -->
+        <!-- ========================= -->
+
+        <section>
+
+            <h2>Call Now</h2>
+
+            <a
+                href="tel:+919999999999"
+                id="callBtn"
+            >
+                Call Now
+            </a>
+
+        </section>
+
+        <hr>
+
+        <!-- ========================= -->
+        <!-- WhatsApp -->
+        <!-- ========================= -->
+
+        <section>
+
+            <h2>WhatsApp</h2>
+
+            <a
+                href="https://wa.me/919999999999"
+                id="whatsappBtn"
+                target="_blank"
+            >
+                Chat on WhatsApp
+            </a>
+
+        </section>
+
+        <hr>
+
+        <!-- ========================= -->
+        <!-- Download Guide -->
+        <!-- ========================= -->
+
+        <section>
+
+            <h2>Download Patient Guide</h2>
+
+            <input
+                type="text"
+                id="guideName"
+                placeholder="Name"
+            >
+
+            <input
+                type="tel"
+                id="guidePhone"
+                placeholder="Phone"
+            >
+
+            <button id="downloadBtn">
+
+                Download Guide
+
+            </button>
+
+        </section>
+
+        <hr>
+
+        <!-- ========================= -->
+        <!-- Clinic Pages -->
+        <!-- ========================= -->
+
+        <section>
+
+            <h2>Clinic Locations</h2>
+
+            <ul>
+
+                <li>Bengaluru - Indiranagar</li>
+                <li>Bengaluru - Whitefield</li>
+                <li>Bengaluru - Jayanagar</li>
+                <li>Hyderabad - Banjara Hills</li>
+                <li>Hyderabad - Gachibowli</li>
+                <li>Hyderabad - Kukatpally</li>
+                <li>Chennai - Anna Nagar</li>
+                <li>Chennai - Velachery</li>
+                <li>Chennai - OMR</li>
+
+            </ul>
+
+        </section>
+
+        <hr>
+
+        <!-- ========================= -->
+        <!-- Blog -->
+        <!-- ========================= -->
+
+        <section id="blog">
+
+            <h2>Orthopaedic Health Tips</h2>
+
+            <p>
+
+                Lorem ipsum dolor sit amet...
+
+            </p>
+
+            <p>
+
+                (Later we will make this long enough for scroll tracking.)
+
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
